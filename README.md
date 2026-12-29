@@ -2,7 +2,7 @@
 
 Web profesional para un soldador autónomo en Zaragoza, orientada a presentar sus servicios y facilitar solicitudes de información.
 
-**[Ver la web publicada](https://rubenpalsis.github.io/soldador/)**
+**[Ver la web publicada](https://rubenpalsis.github.io/alberto-soldadura/)**
 
 ## Funcionalidades
 
